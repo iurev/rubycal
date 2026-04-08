@@ -1,7 +1,9 @@
-TODO: calendar of today's month
+[x] calendar of today's month
+[x] handle args like "2 2025" (month + year)
 
 QA: only current month, no flags
-QA: dont [] current day
+QA: dont highlight current day
 
-also: start with MVP, then show corner cases etc
+plan:
+start with MVP, then handle corner cases
 
